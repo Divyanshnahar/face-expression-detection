@@ -1,0 +1,3 @@
+# Ignore train and validation directories (relative to this .gitignore)
+train/
+validation/
